@@ -6,4 +6,5 @@ div {
   margin-inline: auto;
   grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
   place-items: center;
+  padding: 60px;
 }

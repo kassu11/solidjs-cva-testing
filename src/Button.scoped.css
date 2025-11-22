@@ -1,3 +1,12 @@
+.icon-slot {
+  display: contents;
+
+  _svg {
+    width: 1em;
+    height: 1em;
+  }
+}
+
 .base {
   border: none;
   padding: .5em .5em;
@@ -5,11 +14,6 @@
   display: flex;
   gap: 8px;
   cursor: pointer;
-
-  > _svg {
-    width: 1em;
-    height: 1em;
-  }
 }
 
 .primary {

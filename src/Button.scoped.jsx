@@ -37,6 +37,7 @@ export function Button(props) {
   return (
     <button class={buttonStyles(props)}>
       {props.children}
+      <div class="icon-slot">{props.icon}</div>
     </button>
   )
 }
