@@ -1,0 +1,47 @@
+.base {
+  border: none;
+  padding: .5em .5em;
+  border-radius: 5px;
+  display: flex;
+  gap: 8px;
+  cursor: pointer;
+
+  > _svg {
+    width: 1em;
+    height: 1em;
+  }
+}
+
+.primary {
+  background-color: #35747d;
+  color: #f4f9fa;
+}
+.secondary {
+  border: 2px solid #35747d;
+  background-color: #f4f9fa;
+  color: #35747d;
+}
+
+.icon {
+  border-radius: 50%;
+}
+
+
+.sm {
+  font-size: 16px;
+}
+.md {
+  font-size: 19px;
+}
+.lg {
+  font-size: 20px;
+}
+.xl {
+  font-size: 24px;
+}
+
+
+
+.disabled {
+  opacity: .5;
+}
